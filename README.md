@@ -1,5 +1,5 @@
 <h1 align="center">Oi, eu sou o Gabriel 👋</h1>
-<p align="center"><b>RevOps na Sankhya · automação comercial · front-end</b><br>Uberlândia, MG</p>
+<p align="center"><b>Sales Ops · Analista de CRM na Sankhya · automação comercial · front-end</b><br>Uberlândia, MG</p>
 
 <p align="center">
   <a href="https://gabrielrezende-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfólio-5ee08b?style=for-the-badge&logo=vercel&logoColor=0a0c0b" alt="Portfólio"></a>
@@ -9,7 +9,7 @@
 
 ---
 
-Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje trabalho em **Revenue Operations na Sankhya**, onde construo dentro do CRM as ferramentas que o time comercial usa todo dia: propostas automatizadas, fórmulas de aprovação, integrações e telas geradas por IA. Também curso Análise e Desenvolvimento de Sistemas.
+Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de CRM no time de Sales Ops da Sankhya**, onde construo dentro do CRM as ferramentas que o time comercial usa todo dia: propostas automatizadas, fórmulas de aprovação, integrações e telas geradas por IA. Também curso Análise e Desenvolvimento de Sistemas.
 
 ### 🛠️ O que tenho construído
 
