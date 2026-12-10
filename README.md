@@ -3,13 +3,13 @@
 
 <p align="center">
   <a href="https://gabrielrezende-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfólio-5ee08b?style=for-the-badge&logo=vercel&logoColor=0a0c0b" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/gabriel-henrique-rezende-816058249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/gabrielhrezende/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:rezendegabriel099@gmail.com"><img src="https://img.shields.io/badge/E--mail-222?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
 ---
 
-Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de CRM no time de Sales Ops da Sankhya**, onde construo dentro do CRM as ferramentas que o time comercial usa todo dia: propostas automatizadas, fórmulas de aprovação, integrações e telas geradas por IA. Também curso Análise e Desenvolvimento de Sistemas.
+Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de CRM no time de Sales Ops da Sankhya**, onde construo dentro do CRM as ferramentas que o time comercial usa todo dia: propostas automatizadas, fórmulas de aprovação, integrações e telas geradas por IA. Antes disso, passei quase 2 anos na Ploomes como analista de suporte dedicado à Sankhya. Também curso Análise e Desenvolvimento de Sistemas.
 
 ### 🛠️ O que tenho construído
 
@@ -24,6 +24,7 @@ Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de C
 **Projetos pessoais e freelas**
 
 - **Pixel Explica**: canal de vídeos curtos sobre games e hardware no [YouTube](https://www.youtube.com/@pixelexplicaa), TikTok e Instagram, com modelagem e animação 3D feitas por mim.
+- **Chats próprios com APIs de IA**: assistentes que monto ligando as APIs de modelos a contexto, regras e integrações.
 - **Bot de WhatsApp para clínica médica**: confirmação de presença integrada à agenda da clínica, com agendamento automático por especialidade e convênio na sequência.
 
 **Estudos**
@@ -36,6 +37,16 @@ Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de C
 | App de agenda médica | UI mobile | [ver projeto](https://exemploaplicativomedico.vercel.app) |
 | Jogo 2D no GameMaker | GML | — |
 
+### 🤖 IA no dia a dia
+
+Uso IA para programar, pesquisar, criar conteúdo e automatizar o trabalho, e conecto os modelos por API quando preciso de algo sob medida.
+
+- **ChatGPT Pro** e **Codex**: pesquisa, raciocínio e agente de código
+- **Gemini Pro**: pesquisa e análise de documentos
+- **Claude Pro** e **Claude Code**: projetos de código, automações e documentos
+- **Muse AI**: criação de conteúdo com IA
+- **APIs de IA (OpenAI, Anthropic, Google)**: agentes que criam propostas no CRM e chats próprios vinculados às minhas ferramentas
+
 ### 🧰 Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -45,7 +56,10 @@ Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de C
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT_Pro-10A37F?style=flat-square&logo=openai&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-111?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_Pro-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Pro-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Ploomes CRM](https://img.shields.io/badge/Ploomes_CRM-5ee08b?style=flat-square)
 ![APIs REST](https://img.shields.io/badge/APIs_REST-222?style=flat-square)
 
