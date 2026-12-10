@@ -9,7 +9,7 @@
 
 ---
 
-Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de CRM no time de Sales Ops da Sankhya**, onde construo dentro do CRM as ferramentas que o time comercial usa todo dia: propostas automatizadas, fórmulas de aprovação, integrações e telas geradas por IA. Antes disso, passei quase 2 anos na Ploomes como analista de suporte dedicado à Sankhya. Também curso Análise e Desenvolvimento de Sistemas.
+Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de CRM no time de Sales Ops da Sankhya**, onde construo dentro do CRM as ferramentas que o time comercial usa todo dia: propostas automatizadas, fórmulas de aprovação, integrações e telas geradas por IA. Antes disso, passei quase 2 anos na Ploomes como analista de suporte dedicado à Sankhya. Sou formado em Análise e Desenvolvimento de Sistemas.
 
 ### 🛠️ O que tenho construído
 
@@ -23,7 +23,7 @@ Comecei a programar em 2022 com HTML, CSS e JavaScript. Hoje sou **Analista de C
 
 **Projetos pessoais e freelas**
 
-- **Pixel Explica**: canal de vídeos curtos sobre games e hardware no [YouTube](https://www.youtube.com/@pixelexplicaa), TikTok e Instagram, com modelagem e animação 3D feitas por mim.
+- **Pixel Explica**: canal de vídeos curtos sobre games e hardware no [Instagram](https://www.instagram.com/pixelexplicaa/), TikTok e [YouTube](https://www.youtube.com/@pixelexplicaa). Modelagem e animação 3D feitas por mim; um dos vídeos já passou de **1 milhão de visualizações**.
 - **Chats próprios com APIs de IA**: assistentes que monto ligando as APIs de modelos a contexto, regras e integrações.
 - **Bot de WhatsApp para clínica médica**: confirmação de presença integrada à agenda da clínica, com agendamento automático por especialidade e convênio na sequência.
 
@@ -46,6 +46,10 @@ Uso IA para programar, pesquisar, criar conteúdo e automatizar o trabalho, e co
 - **Claude Pro** e **Claude Code**: projetos de código, automações e documentos
 - **Muse AI**: criação de conteúdo com IA
 - **APIs de IA (OpenAI, Anthropic, Google)**: agentes que criam propostas no CRM e chats próprios vinculados às minhas ferramentas
+
+### 🎤 Eventos
+
+DevFest Triângulo 2026 · Sankhya Connection 2026 · Convenção Ecossistema Sankhya 2026. Fotos no [portfólio](https://gabrielrezende-portfolio.vercel.app/#eventos).
 
 ### 🧰 Stack
 
